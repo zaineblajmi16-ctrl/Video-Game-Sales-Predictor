@@ -40,4 +40,4 @@ os.makedirs("model", exist_ok=True)
 df.to_csv("data/processed/cleaned_vgsales.csv", index=False)
 joblib.dump(scaler, 'model/scaler.pkl')
 
-print(f"✅ Preprocessing complete! Auto-detected '{target_col}' and renamed it to 'Global_Sales'.")
+print(f" Preprocessing complete! Auto-detected '{target_col}' and renamed it to 'Global_Sales'.")
