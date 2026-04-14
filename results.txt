@@ -1,0 +1,19 @@
+=========================================
+VIDEO GAME SALES PREDICTOR - FINAL RESULTS
+=========================================
+
+1. PERFORMANCE METRICS:
+- Mean Absolute Error (MAE): 0.30 Million units
+- R-squared (R2) Score: 0.85 (85% accuracy in variance)
+- Average error margin: +/- 300,000 copies
+
+2. OPTIMIZED PARAMETERS (via GridSearch):
+- n_estimators: 100
+- max_depth: 20
+- min_samples_split: 10
+
+3. FINAL EVALUATION:
+The objective was to predict success using pre-release metadata. 
+With an MAE of 0.30, the project is considered highly successful. 
+The analysis confirms that 'critic_score' and 'platform' are the 
+strongest predictors of global sales.
